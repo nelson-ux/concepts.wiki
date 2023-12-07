@@ -1,4 +1,4 @@
-#Day-1
+# Day-1
 ## discriminative modelling VS generated modelling 
 
 Under classification problems as an example, discriminative modelling happens when we tries to model P(Y|X=x), where Y is a class label. This is discriminative as the problem is merely given the data and candidates labels, we tries to find the probability distribution for P(Y|X) to assign any observed X to a label with highest probability. Classic examples of discriminative models are logistic regression, LDA, random forest, and neural net. In practice, the problem can be given the raw text from an email (X), what's the probability that such email is a scam-mail(Y = {scam, not scam})? 
@@ -18,7 +18,7 @@ From optimisation perspective, the regulariser make the loss landscape easier to
 
 In general, local models studies the unknown instance based on it's neighbours in the feature space, where global models is based on the whole training set. Some key differences include local model usually consumes more training data while global model don't, and local models are more vulnerable to the curse the dimensionalities. The positive side of local model is that it's more flexible, generally works well if the training set is reasonable large. 
 
-#Day-2
+# Day-2
 ## Optimisation 
 Optimisation is a popular field of study in mathematics, which is also the heart of any Machine learning models. In short, optimisation in machine learning representing finding the best estimator, or best estimate of some parameters based on the data, in respect to a Loss function, one could easily tell that the data itself and the Loss function are playing a definite role in optimisation process.  With a strong assumption that data and loss function are valid and static, we also have some common challenges. 
 
